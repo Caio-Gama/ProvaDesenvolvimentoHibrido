@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Caio Gama da Silva Campos
+- Matricula: 1250107775
 
 ## Como rodar
 
@@ -20,9 +20,10 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 ## Questao 1 - Defeitos que impediam o app de funcionar
 
+
 | Arquivo | O que estava errado | Como corrigi |
 |---|---|---|
-| | | |
+| App.js | Importação de um arquivo inexistente chamado ProdutoScreen. | Corrigi o caminho da importação para DetalheScreen, que é o arquivo existente na pasta screens. |
 
 ## Questao 2 - Avaliacoes no Firebase
 

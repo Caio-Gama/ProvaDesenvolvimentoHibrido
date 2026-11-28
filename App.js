@@ -3,7 +3,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { StatusBar } from 'expo-status-bar';
 import ListaScreen from './src/screens/ListaScreen';
-import ProdutoScreen from './src/screens/ProdutoScreen';
+import ProdutoScreen from './src/screens/DetalheScreen';
 import { entrar } from './src/services/sessao';
 
 const Stack = createNativeStackNavigator();
