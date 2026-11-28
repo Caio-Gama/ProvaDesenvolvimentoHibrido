@@ -1,3 +1,4 @@
+
 import { useEffect } from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
@@ -5,6 +6,7 @@ import { StatusBar } from 'expo-status-bar';
 import ListaScreen from './src/screens/ListaScreen';
 import ProdutoScreen from './src/screens/DetalheScreen';
 import { entrar } from './src/services/sessao';
+import { FavoritosProvider } from './src/context/FavoritosContext';
 
 const Stack = createNativeStackNavigator();
 
@@ -14,12 +16,14 @@ export default function App() {
   }, []);
 
   return (
-    <NavigationContainer>
-      <Stack.Navigator>
-        <Stack.Screen name="Lista" component={ListaScreen} options={{ title: 'Catálogo' }} />
-        <Stack.Screen name="Detalhe" component={ProdutoScreen} />
-      </Stack.Navigator>
-      <StatusBar style="auto" />
-    </NavigationContainer>
+    <FavoritosProvider>
+      <NavigationContainer>
+        <Stack.Navigator>
+          <Stack.Screen name="Lista" component={ListaScreen} options={{ title: 'Catálogo' }} />
+          <Stack.Screen name="Detalhe" component={ProdutoScreen} />
+        </Stack.Navigator>
+        <StatusBar style="auto" />
+      </NavigationContainer>
+    </FavoritosProvider>
   );
 }
